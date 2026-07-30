@@ -1,5 +1,7 @@
 # Document Q&A Assistant (RAG Demo)
 
+[![tests](https://github.com/Jamoladdin23/doc-chat-rag/actions/workflows/tests.yml/badge.svg)](https://github.com/Jamoladdin23/doc-chat-rag/actions/workflows/tests.yml)
+
 A retrieval-augmented generation (RAG) assistant for asking natural-language
 questions about your own PDF/TXT/MD documents. Every answer is grounded
 strictly in the uploaded documents and cited with source filename + page
