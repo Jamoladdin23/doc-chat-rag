@@ -10,6 +10,12 @@ Built as a portfolio/demo project with a real client/server split: a FastAPI
 backend exposing a documented, authenticated REST API, and a Streamlit
 frontend that talks to it over HTTP (not by importing backend code).
 
+## Screenshots
+
+| Chat with citations | Interactive API docs |
+|---|---|
+| ![Chat with citations](screenshots/01_chat_with_citations.png) | ![API docs](screenshots/04_api_docs.png) |
+
 ## What it does
 
 - Upload PDF, TXT, or MD files (up to ~300 pages total, 20MB per file)
