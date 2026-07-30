@@ -75,7 +75,20 @@ frontend that talks to it over HTTP (not by importing backend code).
   HTTP only, so it demonstrates the same integration surface a client's
   own system would use.
 
-## Setup
+## Running with Docker
+
+The easiest way to run everything, no local Python setup required:
+
+```bash
+cp .env.example .env
+# edit .env and set OPENAI_API_KEY and API_SHARED_SECRET
+
+docker compose up --build
+```
+
+Backend: `http://localhost:8000/docs` · Frontend: `http://localhost:8501`
+
+## Setup (without Docker)
 
 Requires Python 3.10 (newer versions may not have compatible wheels for
 some dependencies, e.g. `chroma-hnswlib`).
