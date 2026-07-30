@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+chroma_db/
+data/uploads/
+data/sample_docs/
+.pytest_cache/
+.idea/
+*.egg-info/
+.DS_Store
+screenshots/
