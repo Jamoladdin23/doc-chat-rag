@@ -124,8 +124,8 @@ content hash, so it won't duplicate chunks or re-embed anything. Adding a
 genuinely new file only embeds that file's chunks; it never rebuilds or
 re-touches the existing index.
 
-Sample documents (5 public arXiv papers, ~70 pages total) are included in
-`data/sample_docs/` for demoing without needing your own files.
+Sample documents (3 public arXiv papers) are included in `data/sample_docs/`
+for demoing without needing your own files.
 
 ## Running the tests
 
